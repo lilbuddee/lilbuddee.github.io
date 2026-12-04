@@ -1,0 +1,30 @@
+{% comment %}
+  Local override of al_folio_core's parse-safe wrapper for the al_analytics tag.
+
+  Adds a per-browser opt-out so the site owner's own visits are not recorded:
+    - open any page with ?me=1 to stop Google Analytics in this browser
+    - open any page with ?me=0 to turn it back on
+  The choice is stored in localStorage and the parameter is removed from the
+  address bar. Must run before the gtag "config" call emitted below.
+{% endcomment %}
+{% if site.analytics.google %}
+  <script>
+    (function () {
+      var key = 'ga-opt-out';
+      try {
+        var url = new URL(window.location.href);
+        var me = url.searchParams.get('me');
+        if (me === '1') localStorage.setItem(key, '1');
+        if (me === '0') localStorage.removeItem(key);
+        if (me !== null) {
+          url.searchParams.delete('me');
+          history.replaceState(null, '', url.pathname + url.search + url.hash);
+        }
+        if (localStorage.getItem(key) === '1') {
+          window['ga-disable-{{ site.analytics.google }}'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+{% endif %}
+{% al_analytics_scripts %}

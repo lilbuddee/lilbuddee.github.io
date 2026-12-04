@@ -57,3 +57,10 @@ overrides:
     upstream_sha256: b581e43dcfbf21c14f388e2b585474c886fad62f6b5a0444f7832e7f69745f1f
     local_sha256: 56f862bdf019f0527d53b9912116455af5c2f2618b23535639d0e70c88e124d9
     acknowledged_at: "2026-10-08"
+  _includes/plugins/al_analytics_scripts.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.11
+    upstream_path: _includes/plugins/al_analytics_scripts.liquid
+    upstream_sha256: 49c4fa14ad2c1661585a569b79d9897b79c0f4ba7e2278b6c22ed1c0b95da116
+    local_sha256: a2e5ef5df6e9307646f7dc453c701aea24e8f0136b94e913a501f53c488c26b3
+    acknowledged_at: "2026-12-02"
