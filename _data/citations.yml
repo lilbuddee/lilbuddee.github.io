@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-08'
   source: inspirehep
 papers:
   Agashe:2020wph:
@@ -108,7 +108,7 @@ papers:
       Boson Mass
     year: '2024'
   Schwienhorst:2022yqu:
-    citations: 41
+    citations: 42
     record_id: '2155820'
     title: Report of the Topical Group on Top quark physics and heavy flavor production
       for Snowmass 2021
