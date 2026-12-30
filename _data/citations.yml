@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-29'
+  last_updated: '2026-12-30'
   source: inspirehep
 papers:
   Agashe:2020wph:
@@ -37,7 +37,7 @@ papers:
       and $m_W$'
     year: '2024'
   Begel:2025ldu:
-    citations: 13
+    citations: 14
     record_id: '2906143'
     title: United States Muon Collider Community White Paper for the European Strategy
       for Particle Physics Update
